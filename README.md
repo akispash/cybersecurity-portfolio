@@ -12,4 +12,4 @@ This repository showcases practical security automation scripts, database log in
 4. **[Incident Response & NIST Playbook](./04-incident-response-playbook/)** — Structured detection, containment, eradication, and recovery procedures for ransomware/phishing incidents (`NIST CSF`, `Incident Response`).
 
 ## Connect With Me
-- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+- **LinkedIn:** [https://linkedin.com](www.linkedin.com/in/paschalidis-akis)
